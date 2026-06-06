@@ -1,0 +1,7 @@
+2026-06-04 14:46:02,474  INFO      STEP 1: Raw data collection
+2026-06-04 14:46:04,002  INFO      ============================================================
+2026-06-04 14:46:04,002  INFO      Phase 1: Yelp Data Collection
+2026-06-04 14:46:04,003  INFO      ============================================================
+2026-06-04 14:46:04,003  ERROR     
+YELP_API_KEY not set. Add it to your .env file.
+Get a key at: https://www.yelp.com/developers/v3/manage_app

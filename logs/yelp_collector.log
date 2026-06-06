@@ -1,0 +1,140 @@
+2026-06-04 13:46:41,345  INFO      ============================================================
+2026-06-04 13:46:41,345  INFO      Phase 1: Yelp Data Collection
+2026-06-04 13:46:41,345  INFO      ============================================================
+2026-06-04 13:46:55,208  INFO      ============================================================
+2026-06-04 13:46:55,208  INFO      Phase 1: Yelp Data Collection
+2026-06-04 13:46:55,208  INFO      ============================================================
+2026-06-04 13:47:45,981  INFO      ============================================================
+2026-06-04 13:47:45,993  INFO      Phase 1: Yelp Data Collection
+2026-06-04 13:47:45,993  INFO      ============================================================
+2026-06-04 13:49:16,566  INFO      ============================================================
+2026-06-04 13:49:16,566  INFO      Phase 1: Yelp Data Collection
+2026-06-04 13:49:16,566  INFO      ============================================================
+2026-06-04 14:26:08,073  INFO      ============================================================
+2026-06-04 14:26:08,073  INFO      Phase 1: Yelp Data Collection
+2026-06-04 14:26:08,075  INFO      ============================================================
+2026-06-04 14:28:46,826  INFO      ============================================================
+2026-06-04 14:28:46,828  INFO      Phase 1: Yelp Data Collection
+2026-06-04 14:28:46,828  INFO      ============================================================
+2026-06-04 14:30:50,224  INFO      ============================================================
+2026-06-04 14:30:50,224  INFO      Phase 1: Yelp Data Collection
+2026-06-04 14:30:50,224  INFO      ============================================================
+2026-06-04 14:30:50,224  INFO      
+Collecting: home_renovation (target: 320)
+2026-06-04 14:30:50,230  INFO        Query: 'contractors' | industry: home_renovation
+2026-06-04 14:30:50,230  INFO          [DRY RUN] GET /search term=contractors offset=0 limit=50
+2026-06-04 14:30:50,230  INFO        Query: 'renovation' | industry: home_renovation
+2026-06-04 14:30:50,230  INFO          [DRY RUN] GET /search term=renovation offset=0 limit=50
+2026-06-04 14:30:50,230  INFO        Query: 'roofing' | industry: home_renovation
+2026-06-04 14:30:50,230  INFO          [DRY RUN] GET /search term=roofing offset=0 limit=50
+2026-06-04 14:30:50,230  INFO        Query: 'flooring' | industry: home_renovation
+2026-06-04 14:30:50,232  INFO          [DRY RUN] GET /search term=flooring offset=0 limit=50
+2026-06-04 14:30:50,232  INFO        Query: 'painters' | industry: home_renovation
+2026-06-04 14:30:50,233  INFO          [DRY RUN] GET /search term=painters offset=0 limit=50
+2026-06-04 14:30:50,233  INFO        Query: 'plumbing' | industry: home_renovation
+2026-06-04 14:30:50,233  INFO          [DRY RUN] GET /search term=plumbing offset=0 limit=50
+2026-06-04 14:30:50,233  INFO        Query: 'electricians' | industry: home_renovation
+2026-06-04 14:30:50,234  INFO          [DRY RUN] GET /search term=electricians offset=0 limit=50
+2026-06-04 14:30:50,235  INFO        Query: 'handyman' | industry: home_renovation
+2026-06-04 14:30:50,235  INFO          [DRY RUN] GET /search term=handyman offset=0 limit=50
+2026-06-04 14:30:50,235  INFO        Finished 'home_renovation': 0 unique records
+2026-06-04 14:30:50,235  INFO      
+Collecting: automotive (target: 280)
+2026-06-04 14:30:50,235  INFO        Query: 'auto-repair' | industry: automotive
+2026-06-04 14:30:50,237  INFO          [DRY RUN] GET /search term=auto-repair offset=0 limit=50
+2026-06-04 14:30:50,237  INFO        Query: 'oil-change-stations' | industry: automotive
+2026-06-04 14:30:50,237  INFO          [DRY RUN] GET /search term=oil-change-stations offset=0 limit=50
+2026-06-04 14:30:50,237  INFO        Query: 'tires' | industry: automotive
+2026-06-04 14:30:50,237  INFO          [DRY RUN] GET /search term=tires offset=0 limit=50
+2026-06-04 14:30:50,237  INFO        Query: 'auto-detailing' | industry: automotive
+2026-06-04 14:30:50,239  INFO          [DRY RUN] GET /search term=auto-detailing offset=0 limit=50
+2026-06-04 14:30:50,239  INFO        Query: 'body-shops' | industry: automotive
+2026-06-04 14:30:50,239  INFO          [DRY RUN] GET /search term=body-shops offset=0 limit=50
+2026-06-04 14:30:50,239  INFO        Query: 'transmission-repair' | industry: automotive
+2026-06-04 14:30:50,240  INFO          [DRY RUN] GET /search term=transmission-repair offset=0 limit=50
+2026-06-04 14:30:50,240  INFO        Finished 'automotive': 0 unique records
+2026-06-04 14:30:50,240  INFO      Dry run complete.
+2026-06-04 14:31:42,347  INFO      ============================================================
+2026-06-04 14:31:42,347  INFO      Phase 1: Yelp Data Collection
+2026-06-04 14:31:42,347  INFO      ============================================================
+2026-06-04 14:31:42,347  INFO      
+Collecting: home_renovation (target: 320)
+2026-06-04 14:31:42,347  INFO        Query: 'contractors' | industry: home_renovation
+2026-06-04 14:31:42,347  INFO          [DRY RUN] GET /search term=contractors offset=0 limit=50
+2026-06-04 14:31:42,347  INFO        Query: 'renovation' | industry: home_renovation
+2026-06-04 14:31:42,347  INFO          [DRY RUN] GET /search term=renovation offset=0 limit=50
+2026-06-04 14:31:42,347  INFO        Query: 'roofing' | industry: home_renovation
+2026-06-04 14:31:42,347  INFO          [DRY RUN] GET /search term=roofing offset=0 limit=50
+2026-06-04 14:31:42,347  INFO        Query: 'flooring' | industry: home_renovation
+2026-06-04 14:31:42,347  INFO          [DRY RUN] GET /search term=flooring offset=0 limit=50
+2026-06-04 14:31:42,347  INFO        Query: 'painters' | industry: home_renovation
+2026-06-04 14:31:42,352  INFO          [DRY RUN] GET /search term=painters offset=0 limit=50
+2026-06-04 14:31:42,352  INFO        Query: 'plumbing' | industry: home_renovation
+2026-06-04 14:31:42,352  INFO          [DRY RUN] GET /search term=plumbing offset=0 limit=50
+2026-06-04 14:31:42,353  INFO        Query: 'electricians' | industry: home_renovation
+2026-06-04 14:31:42,353  INFO          [DRY RUN] GET /search term=electricians offset=0 limit=50
+2026-06-04 14:31:42,353  INFO        Query: 'handyman' | industry: home_renovation
+2026-06-04 14:31:42,353  INFO          [DRY RUN] GET /search term=handyman offset=0 limit=50
+2026-06-04 14:31:42,354  INFO        Finished 'home_renovation': 0 unique records
+2026-06-04 14:31:42,354  INFO      
+Collecting: automotive (target: 280)
+2026-06-04 14:31:42,354  INFO        Query: 'auto-repair' | industry: automotive
+2026-06-04 14:31:42,354  INFO          [DRY RUN] GET /search term=auto-repair offset=0 limit=50
+2026-06-04 14:31:42,354  INFO        Query: 'oil-change-stations' | industry: automotive
+2026-06-04 14:31:42,354  INFO          [DRY RUN] GET /search term=oil-change-stations offset=0 limit=50
+2026-06-04 14:31:42,356  INFO        Query: 'tires' | industry: automotive
+2026-06-04 14:31:42,356  INFO          [DRY RUN] GET /search term=tires offset=0 limit=50
+2026-06-04 14:31:42,356  INFO        Query: 'auto-detailing' | industry: automotive
+2026-06-04 14:31:42,356  INFO          [DRY RUN] GET /search term=auto-detailing offset=0 limit=50
+2026-06-04 14:31:42,356  INFO        Query: 'body-shops' | industry: automotive
+2026-06-04 14:31:42,356  INFO          [DRY RUN] GET /search term=body-shops offset=0 limit=50
+2026-06-04 14:31:42,356  INFO        Query: 'transmission-repair' | industry: automotive
+2026-06-04 14:31:42,356  INFO          [DRY RUN] GET /search term=transmission-repair offset=0 limit=50
+2026-06-04 14:31:42,356  INFO        Finished 'automotive': 0 unique records
+2026-06-04 14:31:42,356  INFO      Dry run complete.
+2026-06-04 14:31:55,332  INFO      ============================================================
+2026-06-04 14:31:55,334  INFO      Phase 1: Yelp Data Collection
+2026-06-04 14:31:55,334  INFO      ============================================================
+2026-06-04 14:31:55,334  INFO      
+Collecting: home_renovation (target: 320)
+2026-06-04 14:31:55,334  INFO        Query: 'contractors' | industry: home_renovation
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=contractors offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'renovation' | industry: home_renovation
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=renovation offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'roofing' | industry: home_renovation
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=roofing offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'flooring' | industry: home_renovation
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=flooring offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'painters' | industry: home_renovation
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=painters offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'plumbing' | industry: home_renovation
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=plumbing offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'electricians' | industry: home_renovation
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=electricians offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'handyman' | industry: home_renovation
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=handyman offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Finished 'home_renovation': 0 unique records
+2026-06-04 14:31:55,334  INFO      
+Collecting: automotive (target: 280)
+2026-06-04 14:31:55,334  INFO        Query: 'auto-repair' | industry: automotive
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=auto-repair offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'oil-change-stations' | industry: automotive
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=oil-change-stations offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'tires' | industry: automotive
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=tires offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'auto-detailing' | industry: automotive
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=auto-detailing offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'body-shops' | industry: automotive
+2026-06-04 14:31:55,334  INFO          [DRY RUN] GET /search term=body-shops offset=0 limit=50
+2026-06-04 14:31:55,334  INFO        Query: 'transmission-repair' | industry: automotive
+2026-06-04 14:31:55,342  INFO          [DRY RUN] GET /search term=transmission-repair offset=0 limit=50
+2026-06-04 14:31:55,342  INFO        Finished 'automotive': 0 unique records
+2026-06-04 14:31:55,343  INFO      Dry run complete.
+2026-06-04 14:41:46,320  INFO      ============================================================
+2026-06-04 14:41:46,322  INFO      Phase 1: Yelp Data Collection
+2026-06-04 14:41:46,322  INFO      ============================================================
+2026-06-04 14:41:46,322  INFO      
+Collecting: home_renovation (target: 320)
+2026-06-04 14:43:10,320  INFO      ============================================================
+2026-06-04 14:43:10,321  INFO      Phase 1: Yelp Data Collection
+2026-06-04 14:43:10,321  INFO      ============================================================
